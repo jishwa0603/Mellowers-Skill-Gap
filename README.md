@@ -1,5 +1,5 @@
 #  MellowersAI - AI-Powered Learning Platform
-
+Hosted link : http://mellowers.netlify.app
 A comprehensive learning platform that provides personalized skill assessments, AI-generated learning paths, and gamified learning experiences.
 
 ## 🚀 Features
